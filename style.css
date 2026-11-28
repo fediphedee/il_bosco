@@ -246,7 +246,7 @@ a {
 .hero {
   position: relative;
   overflow: hidden;
-  padding: 88px 27px 25px;
+  padding: 88px 27px 31px;
   background-color: var(--color-bg);
 }
 
@@ -316,11 +316,11 @@ a {
 .hero__title {
   font-family: var(--font-display);
   font-weight: var(--fw-bold);
-  font-size: 64px;
-  line-height: 60px;
+  font-size: 80px;
+  line-height: 74px;
   letter-spacing: 0;
   color: var(--color-body);
-  margin-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
 }
 
 /* The title wraps as one run of text (E ALLORA / VAI NEL / BOSCO. on phones). */
