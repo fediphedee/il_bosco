@@ -43,11 +43,11 @@ All tokens are CSS custom properties defined on `:root` in `style.css`. Always u
 | `--color-body` | `#F1EDDC` | Body text, nav labels |
 | `--color-card-bg` | `#F1EDDC` | Card background (same as body) |
 | `--color-card-text` | `#1E3330` | Text on light card backgrounds |
-| `--color-chip-bg` | `#FB7FE0` | Chip fill, search button background |
-| `--color-chip-bg-hover` | `#F060CC` | Chip / search button hover |
+| `--color-chip-bg` | `#F3007C` | Chip fill, search button background |
+| `--color-chip-bg-hover` | `#D4006C` | Chip / search button hover |
 | `--color-chip-text` | `#59002F` | Text on chip background |
 | `--color-footer-bg` | `#59002F` | Footer background (deep burgundy) |
-| `--color-footer-text` | `#FB7FE0` | Footer text and links |
+| `--color-footer-text` | `var(--color-chip-bg)` | Footer text and links |
 | `--color-nav-border` | `#FB7FE0` | Nav link colour (`.nav`) |
 | `--color-card-decoration` | `#1E3330` | Card decorative elements |
 | `--color-perche-bg` | `#F1EDDC` | Perchè view background (inverted, light) |
@@ -62,7 +62,7 @@ Hairlines elsewhere are `--color-body` at 12–30% (`color-mix(in srgb, var(--co
 Background  #1E3330  ████  Slate green
 Heading     #A3E29C  ████  Soft green
 Body text   #F1EDDC  ████  Cream
-Accent      #FB7FE0  ████  Pink
+Accent      #F3007C  ████  Pink
 Footer bg   #59002F  ████  Burgundy
 ```
 

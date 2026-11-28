@@ -5,19 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ilBosco</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="icon" href="assets/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 
   <!-- Preload the webfonts the intro reveals with, so the wordmark is crisp on arrival -->
   <link rel="preload" href="fonts/Akshar-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/InstrumentSans-VariableFont_wdth,wght.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
 
+  <link rel="preload" href="assets/hero-bosco.jpg" as="image">
+
   <script>
-    // Hide the hero the instant JS is confirmed present, so the intro loader has a
-    // clean canvas (no flash of the hero before the loader mounts). loader.js decides
-    // what to do next. If JS is disabled this never runs and the hero stays visible.
-    document.documentElement.classList.add('bosco-loading');
+    // Intro reveal: start with the page hidden so intro.js can bring it in
+    // (forest → title → manifesto → the rest). Skipped for reduced motion; with
+    // JS off this never runs and the page is simply visible. Safety net: if
+    // intro.js never starts the sequence, show everything after 4s.
+    (function () {
+      var root = document.documentElement;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('bosco-intro');
+      setTimeout(function () {
+        if (!root.classList.contains('bosco-go')) root.classList.remove('bosco-intro');
+      }, 4000);
+    })();
   </script>
 
   <!-- Open Graph -->
@@ -46,9 +56,8 @@
 
     <section class="hero">
       <div class="hero__inner">
-        <img src="assets/logo_gif_v2.gif" alt="ilBosco" class="hero__logo">
         <h1 class="hero__title"><span class="hero__line">E ALLORA VAI</span> <span class="hero__line">NEL BOSCO.</span></h1>
-        <p class="hero__manifesto">Usiamo i tool che usano tutti: le stesse piattaforme, le stesse app e gli stessi servizi. Lo facciamo un po' perché è comodo e un po' perché sembra che l'unica alternativa sia andare a vivere nel bosco. Non è così.<br><br>ilBosco è una lista curata di alternative digitali per chi le sta cercando ma non sa da dove iniziare.</p>
+        <p class="hero__manifesto">Usiamo i tool che usano tutti: le stesse piattaforme, le stesse app e gli stessi servizi. Lo facciamo un po' perché è comodo e un po' perché sembra che l'unica alternativa sia andare a vivere nel bosco.<br>Non è così.<br><br>ilBosco è una lista curata di alternative digitali per chi le sta cercando ma non sa da dove iniziare.</p>
       </div>
     </section>
 
@@ -238,7 +247,7 @@
 
   <script src="data.js"></script>
   <script src="answers.js"></script>
-  <script src="loader.js"></script>
+  <script src="intro.js"></script>
   <script src="main.js"></script>
 </body>
 </html>

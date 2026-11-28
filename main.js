@@ -313,21 +313,16 @@ function observeReveal(root) {
 }
 
 function initDefaultReveal() {
-  // When the intro loader is playing it owns the hero reveal (logo + wordmark +
-  // manifesto); we only set up the below-the-fold items here to avoid a clash.
-  const introActive = document.documentElement.classList.contains('bosco-intro');
+  // When the intro reveal is playing (intro.js) it owns the whole first screen:
+  // hero, search and chips. Only run this scroll reveal when it isn't.
+  if (document.documentElement.classList.contains('bosco-intro')) return;
 
-  const heroTargets = introActive ? [] : [
-    document.querySelector('.hero__logo'),
+  [
     document.querySelector('.hero__title'),
     document.querySelector('.hero__manifesto'),
-  ];
-  const belowTargets = [
     document.querySelector('.search-box'),
     document.querySelector('.chips'),
-  ];
-
-  [...heroTargets, ...belowTargets].forEach((el, i) => {
+  ].forEach((el, i) => {
     if (!el) return;
     el.classList.add('reveal');
     el.style.transitionDelay = `${i * 80}ms`;
