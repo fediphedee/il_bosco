@@ -41,11 +41,11 @@
     REDUCED_MS:    300,
 
     // Assets
-    MASCOT:        'assets/bosco_animated_logo.gif',
+    MASCOT:        'assets/logo_gif_v2.gif',
     STATIC_MASCOT: 'assets/Bosco_logo_green.png',  // first-frame fallback (reduced motion)
     // ↑ Swap MASCOT to an APNG / animated WebP / Lottie here when you have one —
     //   sharper + lighter than GIF. Everything else stays the same.
-    HERO_ASSETS:   ['assets/bosco_animated_logo.gif', 'assets/nav-wordmark.svg', 'assets/Footer%20V2.svg'],
+    HERO_ASSETS:   ['assets/logo_gif_v2.gif', 'assets/nav-wordmark.svg', 'assets/Footer%20V2.svg'],
 
     SS_KEY:        'boscoIntroPlayed',
   };

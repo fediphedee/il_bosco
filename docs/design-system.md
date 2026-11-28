@@ -38,20 +38,20 @@ All tokens are CSS custom properties defined on `:root` in `style.css`. Always u
 
 | Token | Value | Role |
 |---|---|---|
-| `--color-bg` | `#044237` | Page background (dark green) |
-| `--color-heading` | `#3FEE9A` | Display headings, chip borders, accents |
-| `--color-body` | `#E9EBE6` | Body text, nav labels |
-| `--color-card-bg` | `#E9EBE6` | Card background (same as body) |
-| `--color-card-text` | `#044237` | Text on light card backgrounds |
+| `--color-bg` | `#1E3330` | Page background (slate green) |
+| `--color-heading` | `#A3E29C` | Display headings, chip borders, accents |
+| `--color-body` | `#F1EDDC` | Body text, nav labels |
+| `--color-card-bg` | `#F1EDDC` | Card background (same as body) |
+| `--color-card-text` | `#1E3330` | Text on light card backgrounds |
 | `--color-chip-bg` | `#FB7FE0` | Chip fill, search button background |
 | `--color-chip-bg-hover` | `#F060CC` | Chip / search button hover |
 | `--color-chip-text` | `#59002F` | Text on chip background |
 | `--color-footer-bg` | `#59002F` | Footer background (deep burgundy) |
 | `--color-footer-text` | `#FB7FE0` | Footer text and links |
 | `--color-nav-border` | `#FB7FE0` | Nav link colour (`.nav`) |
-| `--color-card-decoration` | `#044237` | Card decorative elements |
-| `--color-perche-bg` | `#E9EBE6` | Perchè view background (inverted, light) |
-| `--color-perche-text` | `#023028` | Text on the Perchè view |
+| `--color-card-decoration` | `#1E3330` | Card decorative elements |
+| `--color-perche-bg` | `#F1EDDC` | Perchè view background (inverted, light) |
+| `--color-perche-text` | `#15241F` | Text on the Perchè view |
 | `--color-perche-hairline` | `rgba(217, 217, 217, 0.2)` | Perchè nav hairline |
 
 Hairlines elsewhere are `--color-body` at 12–30% (`color-mix(in srgb, var(--color-body) 30%, transparent)`), never a new grey.
@@ -59,9 +59,9 @@ Hairlines elsewhere are `--color-body` at 12–30% (`color-mix(in srgb, var(--co
 **Palette at a glance:**
 
 ```
-Background  #044237  ████  Dark green
-Heading     #3FEE9A  ████  Mint green
-Body text   #E9EBE6  ████  Off-white
+Background  #1E3330  ████  Slate green
+Heading     #A3E29C  ████  Soft green
+Body text   #F1EDDC  ████  Cream
 Accent      #FB7FE0  ████  Pink
 Footer bg   #59002F  ████  Burgundy
 ```
@@ -264,7 +264,7 @@ Pill-shaped input + submit button. Two variants: the default homepage style and 
 |---|---|---|
 | Default | `rgba(body, 0.8)` | none |
 | Hover (unfocused) | `rgba(body, 1)` | none |
-| Focus-within | `--color-heading` | `0 0 0 3px rgba(#3FEE9A, 0.12)` |
+| Focus-within | `--color-heading` | `0 0 0 3px rgba(#A3E29C, 0.12)` |
 
 **Button ripple:** On `mousedown`, a `.ripple` span is appended to `.search-box__btn` and removed after the `ripple-out` animation completes (`520ms`).
 
@@ -289,7 +289,7 @@ Displays the user's search query as a chat message in the answer view. Right-ali
 
 **Visual spec:**
 - Background: `--color-heading` (mint green)
-- Text: `--color-bg` (dark green)
+- Text: `--color-bg` (slate green)
 - Border-radius: `20px 20px 4px 20px` — tail bottom-left, simulating a sent message
 - Max-width: `85%`
 - Animation: `bubble-in` — scale from 0.88 + translateY with a spring easing (`cubic-bezier(0.34, 1.4, 0.64, 1)`)
