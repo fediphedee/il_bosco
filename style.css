@@ -250,16 +250,22 @@ a {
   background-color: var(--color-bg);
 }
 
+/* Mobile: a fixed 839×313 painting band at the top of the hero (per Paper),
+   anchored to the viewport centre (its centre sits 27.5px right of it) so the
+   crop holds across phone widths. The manifesto runs onto flat green below. */
 .hero::before {
   content: '';
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: calc(50% - 392px);
+  width: 839px;
+  height: 313px;
   z-index: 0;
   background-image:
     linear-gradient(to bottom, transparent 89%, var(--color-bg) 100%),
     url('assets/hero-bosco.jpg');
-  background-size: 100% 100%, 299% auto;
-  background-position: center, 51% center;
+  background-size: 100% 100%, cover;
+  background-position: center, center;
   background-repeat: no-repeat;
 }
 
@@ -269,8 +275,10 @@ a {
   }
 
   .hero::before {
+    left: 0;
+    width: 100%;
+    height: 100%;
     background-size: 100% 100%, 122% auto;
-    background-position: center, center;
   }
 }
 
