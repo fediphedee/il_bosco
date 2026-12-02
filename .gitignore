@@ -3,3 +3,6 @@
 
 # Brand reference page: local only, never deployed
 brand.html
+
+# Local backups of earlier versions
+_backup/
