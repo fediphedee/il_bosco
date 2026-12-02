@@ -11,6 +11,16 @@
       "alt": ""
     },
     {
+      "id": "euronews-meta-multata-garante-2026-11",
+      "testata": "Euronews",
+      "titolo": "Meta multata per 805 milioni: Facebook accede alle foto degli smartphone senza consenso",
+      "url": "https://it.euronews.com/2026/11/14/meta-multata-per-805-milioni-facebook-accede-alle-foto-degli-smartphone-senza-consenso",
+      "data": "2026-11-14",
+      "commento": "Il Garante privacy multa Meta per 805 milioni: l’app Facebook su Android leggeva la galleria del telefono, metadati compresi, senza un consenso specifico. Un buon motivo per rivedere i permessi delle app.",
+      "immagine": "articoli/images/meta-multata.jpg",
+      "alt": ""
+    },
+    {
       "id": "agendadigitale-sovranita-midterm-2026-11",
       "testata": "Agenda Digitale",
       "titolo": "Perché la sovranità digitale rimane prioritaria in UE dopo le midterm Usa",
